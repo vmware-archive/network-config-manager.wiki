@@ -21,9 +21,9 @@
                  DNS: 172.16.130.2
       Search Domains: test4
 ```
-###Creating Virtual NetDev VLAN via networkd
+### Creating Virtual NetDev VLAN via systemd-networkd
 
-####Create a .netdev file
+#### Create a .netdev file
 The first step is to the VLAN ID – a unique number – as network device ([netdev](https://www.freedesktop.org/software/systemd/man/systemd.netdev.html#%5BVLAN%5D%20Section%20Options)).
 ```
 ❯ sudo cat /etc/systemd/network/10-vlan-95.netdev 
