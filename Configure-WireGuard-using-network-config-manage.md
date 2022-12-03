@@ -1,4 +1,4 @@
-[WireGuard](https://www.wireguard.com/) is an extremely simple, fast and modern VPN that is built into Linux kernel 5.6 and above. This article presents configuration on [Photon OS](https://vmware.github.io/photon/) (Linux-based operating system) for `[systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd.netdev.html#%5BWireGuard%5D%20Section%20Options)` using [network-config-manager](https://github.com/vmware/network-config-manager).
+[WireGuard](https://www.wireguard.com/) is an extremely simple, fast and modern VPN that is built into Linux kernel 5.6 and above. This article presents configuration on [Photon OS](https://vmware.github.io/photon/) (Linux-based operating system) for [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd.netdev.html#%5BWireGuard%5D%20Section%20Options) using [network-config-manager](https://github.com/vmware/network-config-manager).
 We need to install [wireguard-tools](https://git.zx2c4.com/wireguard-tools/). Can be downloaded or install via `tdnf`
 ```
 ❯ sudo tdnf install wireguard-tools -y
