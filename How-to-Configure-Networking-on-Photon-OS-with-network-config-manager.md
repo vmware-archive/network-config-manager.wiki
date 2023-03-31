@@ -3,7 +3,7 @@ network-config-manager is the Photon OS network configuration tool in all Photon
 In this tutorial, you will learn how to configure networks in Photon OS using network-config-manager. We will look at both static and dynamic IP configurations. I will be using Photon 4.0 to describe the process in this article.
 
 ### Network configuration using with network-config-manager
-You can find the new configuration files at /etc/network-config-manager/*.yaml. Photon OS server generates network-config-manager configuration file for system-networkd named 01-dhcp.yaml.
+You can find the new configuration files at /etc/network-config-manager/*.yaml. When network-config-manager installed it generates network-config-manager configuration file for systemd-networkd named 01-dhcp.yaml.
 
 Now let’s move towards network configuration. Follow the steps below to configure static or dynamic IP addressing in Photon OS:
 
@@ -31,16 +31,16 @@ Note the interface name that you want to configure using network-config-manager.
 
 2. The network-config-manager default configuration file is under the directory /etc/network-config-manager. You can find that using the following command:
 ```
-❯ ls /etc/network-config-manager/
+❯ ls /etc/network-config-manager/yaml
 ```
 3. To view the content of network-config-manager network configuration file, run the following command:
 ```
-❯ cat /etc/network-config-manager/*.yaml
+❯ cat /etc/network-config-manager/yaml/*.yaml
 ```
 
 4. Now you will need to open the configuration file in any editor: As I am using Nano editor to edit the configuration file, so I will run:
 ```
-❯ sudo vim /etc/network-config-manager/01-network.yaml
+❯ sudo vim /etc/network-config-manager/yaml/01-network.yaml
 ```
 
 5. Update the configuration file as per your networking needs. For static IP addressing, add the IP address, Gateway, DNS information while for dynamic IP addressing, there is no need to add this information as it will get this information from DHCP server. Use the following syntax to edit the configuration file.
